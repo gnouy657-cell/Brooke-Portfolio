@@ -88,6 +88,8 @@ p {
   text-align: center;
   margin-top: 10px;
   max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 
@@ -263,10 +265,38 @@ p {
   align-items: center;
   padding: 30px;
   text-align: center;
-  background-color: var(--book-green);
-  background-size: 100% 100%, cover;
-  background-position: center;
+  
+
+background:
+  radial-gradient(circle at 8% 12%, #f5d477 0 2px, transparent 3px),
+  radial-gradient(circle at 18% 32%, #e8bd58 0 1.5px, transparent 3px),
+  radial-gradient(circle at 30% 15%, #f5d477 0 2px, transparent 3px),
+  radial-gradient(circle at 42% 28%, #e8bd58 0 1px, transparent 2px),
+  radial-gradient(circle at 55% 10%, #f5d477 0 2px, transparent 3px),
+  radial-gradient(circle at 68% 24%, #e8bd58 0 1.5px, transparent 3px),
+  radial-gradient(circle at 82% 12%, #f5d477 0 2px, transparent 3px),
+  radial-gradient(circle at 94% 30%, #e8bd58 0 1.5px, transparent 3px),
+  radial-gradient(circle at 12% 52%, #e8bd58 0 1.5px, transparent 3px),
+  radial-gradient(circle at 25% 72%, #f5d477 0 2px, transparent 3px),
+  radial-gradient(circle at 38% 58%, #e8bd58 0 1px, transparent 2px),
+  radial-gradient(circle at 52% 78%, #f5d477 0 2px, transparent 3px),
+  radial-gradient(circle at 65% 48%, #e8bd58 0 1.5px, transparent 3px),
+  radial-gradient(circle at 78% 68%, #f5d477 0 2px, transparent 3px),
+  radial-gradient(circle at 90% 55%, #e8bd58 0 1px, transparent 2px),
+  radial-gradient(circle at 15% 90%, #f5d477 0 2px, transparent 3px),
+  radial-gradient(circle at 35% 92%, #e8bd58 0 1.5px, transparent 3px),
+  radial-gradient(circle at 72% 92%, #f5d477 0 2px, transparent 3px),
+  radial-gradient(circle at 95% 88%, #e8bd58 0 1.5px, transparent 3px),
+  radial-gradient(
+   ellipse at 5% 12%,
+   rgba(255, 215, 120, 0.65) 0%,
+   rgba(230, 180, 75, 0.35) 8%,
+    rgba(210, 165, 65, 0.12) 18%,
+    transparent 32%
+  ),
+  linear-gradient(135deg, var(--book-green), var(--book-dark-green));
   background-repeat: no-repeat;
+  background-size: 100% 100%;
   color: var(--book-cream);
   border-radius: 8px 14px 14px 8px;
   box-shadow: 5px 8px 18px rgba(0, 0, 0, 0.3);
@@ -274,6 +304,17 @@ p {
   backface-visibility: hidden;
   transition: transform 1s ease, opacity 0.5s ease;
   color: #d6b45c
+}
+
+
+.gold-galaxy {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 285px;
+  height: 240px;
+  z-index: 0;
+  pointer-events: none;
 }
 
 .book-cover:hover {
@@ -295,19 +336,29 @@ p {
 }
 
 .book-cover h3 {
-  color: #d6b45c;
+  color: #f0ead6;
   font-size: 20px;
   font-weight: normal;
   line-height: 1.5;
   max-width: 650px;
+  width: 100%;
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 .book-cover span {
-  color: #f0f5ac;
+  color: #e6c66f;
   margin-top: 40px;
 }
 
-
+.book-cover h2,
+.book-cover h3,
+.book-cover span {
+  position: relative;
+  left: 14px;
+  top: 15px;
+}
 
 .open-book {
   position: absolute;
@@ -523,6 +574,45 @@ p {
     height: 380px;
   }
 
+  .book-cover {
+    padding-top: 125px;
+    justify-content: center;
+  }
+
+  .book-cover h2,
+  .book-cover h3,
+  .book-cover span {
+    position: static;
+    left: auto;
+    top: auto;
+  }
+
+  .book-cover h2 {
+    font-size: 43px;
+    line-height: 1.1;
+    margin-bottom: 12px;
+  }
+
+  .book-cover h3 {
+    font-size: 15px;
+    line-height: 1.4;
+    max-width: 100%;
+    margin: 0;
+  }
+
+  .book-cover span {
+    font-size: 14px;
+    margin-top: 16px;
+    margin-bottom: 0;
+  }
+
+  .open-book {
+    position: static;
+    margin-top: 15px;
+    padding: 9px 16px;
+    font-size: 13px;
+  }
+
   .book-page {
     padding: 12px;
   }
@@ -560,15 +650,6 @@ p {
   .book-controls #close-book {
     right: 10px;
     bottom: 8px;
-  }
-
-  .book-cover span {
-    margin-top: 25px;
-    margin-bottom: 35px;
-  }
-
-  .open-book {
-    bottom: 12px;
   }
 }
 
@@ -723,20 +804,22 @@ p {
 
 .home-contact {
   max-width: 760px;
-  margin: 10px auto 25px;
+  margin: 45px auto 25px;
   padding: 0 15px;
 }
 
 .work-inquiry {
   background-color: #cbd9c2;
+  justify-content: flex-start;
   padding: 25px 40px;
   border-radius: 8px;
   display: flex;
-  justify-content: space-between;
+  flex-direction: column;
   align-items: center;
-  gap: 20px;
-  width: 75%;
+  gap: 5px;
+  width: 60%;
   margin: 0 auto;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
 }
 
 .inquiry-text h2 {
@@ -752,11 +835,14 @@ p {
   background-color: transparent;
   border-radius: 0;
   box-shadow: none;
+  padding: 0;
 }
 
 .home-email {
   text-align: center;
-  margin: 32px 0 20px;
+  margin: -10px 0 0;
+  padding: 0;
+  line-height: 1;
 }
 
 .home-email a {
@@ -772,8 +858,8 @@ p {
 .home-social-links {
   display: flex;
   justify-content: center;
-  gap: 30px;
-  margin-bottom: 25px;
+  gap: 25px;
+  margin-bottom: 30px;
 }
 
 .home-social-links a {
@@ -784,6 +870,10 @@ p {
 
 .home-social-links a:hover {
   color: #185c50;
+}
+
+.contact-methods {
+  margin-top: 25px;
 }
 
 .home-footer {

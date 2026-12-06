@@ -1,4 +1,3 @@
-
 const book = document.getElementById("book");
 const bookCover = document.getElementById("book-cover");
 const bookInterior = document.getElementById("book-interior");
@@ -53,6 +52,8 @@ prevPage.addEventListener("click", (event) => {
   if (currentPage > 0) {
     currentPage--;
     updateBook();
+  } else if (currentPage === 0) {
+    closeBook.click();
   }
 });
 
@@ -74,7 +75,7 @@ function updateBook() {
   prevPage.style.display =
     currentPage > 0 ? "block" : "block";
 
-  prevPage.hidden = currentPage <= 0;
+  prevPage.hidden = currentPage < 0;
 
   nextPage.hidden = currentPage >= totalPages - 1;
 
