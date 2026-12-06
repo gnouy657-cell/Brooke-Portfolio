@@ -36,7 +36,7 @@ h2 {
 h3 {
   font-size: 24px;
   opacity: 0.7;
-  margin-bottom: 8px !important;
+  margin-bottom: 8px;
 }
 
 p {
@@ -266,7 +266,6 @@ p {
   padding: 30px;
   text-align: center;
   
-
 background:
   radial-gradient(circle at 8% 12%, #f5d477 0 2px, transparent 3px),
   radial-gradient(circle at 18% 32%, #e8bd58 0 1.5px, transparent 3px),
@@ -303,7 +302,6 @@ background:
   transform-origin: left center;
   backface-visibility: hidden;
   transition: transform 1s ease, opacity 0.5s ease;
-  color: #d6b45c
 }
 
 
@@ -655,7 +653,7 @@ background:
 
 .about-section {
   padding-top: 45px;
-  padding-bottom: 0px;
+  padding-bottom: 0;
 }
 
 .about-section .container {
@@ -767,13 +765,13 @@ background:
   align-items: center;
   flex-wrap: wrap;
   gap: 35px;
-  margin: 0 auto;
+  margin: 25px auto 0;
 }
 
 .contact-page .email-link {
   color: var(--primary-color);
   font-size: 36px;
-  text-decoration: none !important;
+  text-decoration: none;
   border-bottom: none;
   transition: all 0.3s ease;
 }
@@ -810,7 +808,6 @@ background:
 
 .work-inquiry {
   background-color: #cbd9c2;
-  justify-content: flex-start;
   padding: 25px 40px;
   border-radius: 8px;
   display: flex;
@@ -870,10 +867,6 @@ background:
 
 .home-social-links a:hover {
   color: #185c50;
-}
-
-.contact-methods {
-  margin-top: 25px;
 }
 
 .home-footer {
@@ -941,7 +934,7 @@ background:
     height: auto;
   }
 
-    .project-image {
+  .project-image {
     width: 100%;
     height: auto;
     max-width: 100%;
