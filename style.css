@@ -22,6 +22,7 @@ h3 {
   text-align: center;
   margin: 0;
   color: black;
+  font-family: 'Playwrite AU SA', sans-serif;
 }
 
 h1 {
@@ -215,6 +216,11 @@ p {
   font-size: 22px;
   margin-top: auto;
   margin-bottom: 15px;
+  font-family: 'Quicksand', sans-serif;
+}
+
+.project-box p {
+  font-family: 'Quicksand', sans-serif;
 }
 
 .project-box:hover {
@@ -328,9 +334,9 @@ background:
 
 .book-cover h2 {
   color: #d6b45c;
-  font-family: "Zeyada", cursive;
   font-size: 70px;
   margin-bottom: 20px;
+  font-family: 'Playwrite AU SA', sans-serif;
 }
 
 .book-cover h3 {
@@ -339,15 +345,18 @@ background:
   font-weight: normal;
   line-height: 1.5;
   max-width: 650px;
+  margin-top: 20px;
   width: 100%;
   text-align: center;
   margin-left: auto;
   margin-right: auto;
+  font-family: 'Shantell Sans', sans-serif;
 }
 
 .book-cover span {
   color: #e6c66f;
-  margin-top: 40px;
+  margin-top: 25px;
+  font-family: playwrite au sa, sans-serif;
 }
 
 .book-cover h2,
@@ -665,11 +674,17 @@ background:
 
 .about-section h1 {
   margin-bottom: 10px;
-  font-size: 50px;
+  font-size: 55px;
+  font-weight: 700;
+  font-style: normal;
+  font-family: 'Quicksand', sans-serif;
 }
 
 .about-section h2 {
-  font-family: 'Give You Glory', cursive;
+  font-family: 'Quicksand', sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
   font-size: 35px;
 }
 
@@ -714,7 +729,7 @@ background:
   padding: 0;
   font-size: 17px;
   line-height: 1.7;
-  margin-bottom: 20px;
+  margin-bottom: 40px;
   text-align: center;
 }
 
@@ -723,10 +738,11 @@ background:
   font-size: 55px;
   margin-top: 55px;
   margin-bottom: 20px;
+  font-weight: 600;
 }
 
 .projects-page > p {
-  font-family: 'Give You Glory', cursive;
+  font-family: 'Quicksand', sans-serif;
   font-weight: 400;
   font-style: normal;
   font-size: 30px;
@@ -745,9 +761,9 @@ background:
 }
 
 .contact-page #contact h1 {
-  font-family: "Give You Glory", cursive;
+  font-family: 'Quicksand', sans-serif;
   font-size: 75px;
-  font-weight: 700;
+  font-weight: 500;
   -webkit-text-stroke: 0.5px currentColor;
   margin: 0 0 55px;
 }
@@ -757,6 +773,7 @@ background:
   width: 90%;
   margin: 0 auto 65px;
   text-align: center;
+  font-family: 'Quicksand', sans-serif;
 }
 
 .contact-methods {
@@ -802,7 +819,7 @@ background:
 
 .home-contact {
   max-width: 760px;
-  margin: 45px auto 25px;
+  margin: 10px auto 25px;
   padding: 0 15px;
 }
 
@@ -940,3 +957,4 @@ background:
     max-width: 100%;
   }
 }
+
