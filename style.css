@@ -658,6 +658,23 @@ background:
     right: 10px;
     bottom: 8px;
   }
+
+    @media (max-width: 600px) {
+
+  .book-page.right-page {
+    padding: 20px 12px 12px;
+    box-sizing: border-box;
+    overflow-y: auto;
+  }
+
+  .book-page.right-page h3 {
+    position: relative;
+    top: auto;
+    margin-top: 0;
+    padding-top: 5px;
+    font-size: 17px;
+    line-height: 1.4;
+  }
 }
 
 .about-section {
