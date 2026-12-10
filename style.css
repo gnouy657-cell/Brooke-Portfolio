@@ -621,20 +621,34 @@ background:
   }
 
   .book-page {
-    padding: 12px;
+     justify-content: flex-start;
+    padding: 18px 12px 12px;
+    overflow-y: auto;
+    box-sizing: border-box;
+  }
+
+  .book-spread {
+    padding-bottom: 65px;
   }
 
   .book-page h3 {
     font-size: 17px;
+    line-height: 1.4;
+    margin-top: 5px;
+    margin-bottom: 12px;
+    flex-shrink: 0;
   }
 
   .book-page p {
+    margin-top: 0;
     font-size: 13px;
-    padding: 9px;
+    line-height: 1.5;
   }
 
   .book-page img {
     max-height: 220px;
+    height: auto;
+    object-fit: contain;
   }
 
   .book-controls #prev-page {
@@ -657,23 +671,6 @@ background:
   .book-controls #close-book {
     right: 10px;
     bottom: 8px;
-  }
-
-    @media (max-width: 600px) {
-
-  .book-page.right-page {
-    padding: 20px 12px 12px;
-    box-sizing: border-box;
-    overflow-y: auto;
-  }
-
-  .book-page.right-page h3 {
-    position: relative;
-    top: auto;
-    margin-top: 0;
-    padding-top: 5px;
-    font-size: 17px;
-    line-height: 1.4;
   }
 }
 
@@ -974,4 +971,3 @@ background:
     max-width: 100%;
   }
 }
-
