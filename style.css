@@ -22,7 +22,7 @@ h3 {
   text-align: center;
   margin: 0;
   color: black;
-  font-family: 'Playwrite AU SA', sans-serif;
+  font-family: 'Quicksand';
 }
 
 h1 {
@@ -48,6 +48,7 @@ p {
   font-size: 20px;
   line-height: 1.5;
   text-align: center;
+  font-family: 'Quicksand';
 }
 
 .home-page {
@@ -350,7 +351,7 @@ background:
   text-align: center;
   margin-left: auto;
   margin-right: auto;
-  font-family: 'Shantell Sans', sans-serif;
+  font-family: 'Quicksand', sans-serif;
 }
 
 .book-cover span {
@@ -383,6 +384,7 @@ background:
 .book-interior {
   position: absolute;
   inset: 0;
+  z-index: 6;
   display: none;
   overflow: hidden;
   background: var(--book-cream);
@@ -745,6 +747,11 @@ background:
   line-height: 1.7;
   margin-bottom: 40px;
   text-align: center;
+}
+
+.completed-project {
+  text-align: center;
+  margin-top: 5px;
 }
 
 .projects-page h1 {
