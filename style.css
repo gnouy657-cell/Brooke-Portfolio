@@ -622,12 +622,12 @@ background:
     font-size: 13px;
   }
 
-  .book-page {
-     justify-content: flex-start;
-    padding: 18px 12px 12px;
-    overflow-y: auto;
-    box-sizing: border-box;
-  }
+ .book-page {
+  justify-content: center;
+  padding: 18px 12px 12px;
+  overflow-y: auto;
+  box-sizing: border-box;
+}
 
   .book-spread {
     padding-bottom: 65px;
